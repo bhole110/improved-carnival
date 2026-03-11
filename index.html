@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TG-JOIN NOW</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--blue:#38bdf8;
+--blue2:#60a5fa;
+--bg1:#020617;
+--bg2:#020d1f;
+}
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+height:100vh;
+font-family:Inter,system-ui,sans-serif;
+color:#fff;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:
+radial-gradient(circle at 20% 20%, rgba(56,189,248,.15), transparent 40%),
+radial-gradient(circle at 80% 80%, rgba(96,165,250,.15), transparent 40%),
+linear-gradient(120deg,var(--bg1),var(--bg2));
+}
+
+/* PARTICLES */
+
+body::before{
+content:"";
+position:absolute;
+inset:0;
+background-image:radial-gradient(#38bdf8 1px, transparent 1px);
+background-size:60px 60px;
+opacity:.04;
+animation:move 20s linear infinite;
+}
+
+@keyframes move{
+from{background-position:0 0}
+to{background-position:600px 600px}
+}
+
+.wrapper{
+max-width:420px;
+width:100%;
+padding:2.5rem 2rem;
+text-align:center;
+position:relative;
+z-index:1;
+}
+
+/* LOGO */
+
+.logo{
+font-size:2.3rem;
+font-weight:900;
+color:var(--blue);
+text-shadow:0 0 35px rgba(56,189,248,.9);
+}
+
+.subtitle{
+margin-top:1rem;
+font-size:1.05rem;
+color:#cbd5f5;
+line-height:1.6;
+}
+
+/* VERIFIED */
+
+.verify{
+margin-top:.8rem;
+font-size:.85rem;
+color:#7dd3fc;
+display:flex;
+justify-content:center;
+gap:.4rem;
+align-items:center;
+}
+
+/* MAIN BUTTON */
+
+.btn{
+margin-top:1.4rem;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:.5rem;
+padding:1rem 2.6rem;
+border-radius:999px;
+background:linear-gradient(45deg,var(--blue),var(--blue2));
+color:#020617;
+font-size:1.15rem;
+font-weight:900;
+text-decoration:none;
+box-shadow:0 0 45px rgba(56,189,248,.75);
+position:relative;
+overflow:hidden;
+animation:pulseGlow 1.8s infinite, shake 4s infinite;
+}
+
+@keyframes pulseGlow{
+0%,100%{box-shadow:0 0 35px rgba(56,189,248,.7)}
+50%{box-shadow:0 0 70px rgba(96,165,250,1)}
+}
+
+@keyframes shake{
+0%,100%{transform:translateX(0)}
+92%{transform:translateX(0)}
+94%{transform:translateX(-4px)}
+96%{transform:translateX(4px)}
+98%{transform:translateX(-4px)}
+}
+
+/* SHINE */
+
+.btn::after{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(120deg,transparent,rgba(255,255,255,.7),transparent);
+transform:translateX(-100%);
+animation:shine 2.2s infinite;
+}
+
+@keyframes shine{
+to{transform:translateX(100%)}
+}
+
+/* SMALL BUTTON */
+
+.small-btn{
+display:none;
+margin-top:1.3rem;
+padding:.45rem 1.2rem;
+font-size:.78rem;
+border-radius:999px;
+border:1px solid rgba(96,165,250,.5);
+color:#93c5fd;
+text-decoration:none;
+}
+
+/* FOOTER */
+
+.footer{
+margin-top:2rem;
+font-size:.7rem;
+color:#64748b;
+}
+</style>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2865927056943719');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2865927056943719&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<div class="logo">SHAHIL X ARMY</div>
+
+<div class="subtitle">
+DAILY LIVE SURESHOT<br>
+JOIN TELEGRAM
+</div>
+
+<div class="verify">
+🔒 Secure • ✅ Verified Channel
+</div>
+
+<a href="https://t.me/+wiTR-CzApOQxZjc9" class="btn" onclick="lead()">
+🔥 JOIN TELEGRAM
+</a>
+
+<a href="https://t.me/+wiTR-CzApOQxZjc9" class="small-btn" id="adsBtn" onclick="lead()">
+ADS SETUP
+</a>
+
+<div class="footer">
+© 2025 @BHOLENOTOP TG. All rights reserved.
+</div>
+
+</div>
+
+<script>
+
+function lead(){
+if(navigator.vibrate){
+navigator.vibrate([40,30,40]);
+}
+}
+
+/* SHOW ADS BUTTON */
+
+const delay = Math.floor(Math.random() * 1000) + 1000;
+
+setTimeout(()=>{
+document.getElementById("adsBtn").style.display="inline-block";
+}, delay);
+
+</script>
+
+</body>
+</html>
